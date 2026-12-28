@@ -13,6 +13,7 @@ The **AAAO Swarm AI Frontend** is a Next.js dashboard for monitoring and ad-hoc 
 ## Prerequisites
 
 - Node.js 18+ (or use the provided Docker image)
+- [pnpm](https://pnpm.io/) 8+
 - Backend running at `http://localhost:8000` (or configured via `NEXT_PUBLIC_API_URL`)
 
 ## Quick Start (Local Development)
@@ -21,9 +22,7 @@ The **AAAO Swarm AI Frontend** is a Next.js dashboard for monitoring and ad-hoc 
 
 ```bash
 cd aaao-swarm-ai-frontend
-npm install
-# or
-yarn install
+pnpm install
 ```
 
 ### 2. Configure Environment
@@ -37,9 +36,7 @@ cp .env.example .env
 ### 3. Run the Development Server
 
 ```bash
-npm run dev
-# or
-yarn dev
+pnpm dev
 ```
 
 The dashboard will be available at `http://localhost:3000`.
@@ -163,10 +160,10 @@ docker build -t aaao-swarm-ai-frontend .
 
 ```bash
 # Build for production
-npm run build
+pnpm run build
 
 # Start production server
-npm start
+pnpm start
 ```
 
 ## Development
